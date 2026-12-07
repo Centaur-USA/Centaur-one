@@ -486,7 +486,7 @@ header { position: relative !important; }
 
       const form = e.target;
       const data = new FormData(form);
-      let body = 'Centaur One Quote Request%0A%0A';
+      let body = 'CentaurOne Quote Request%0A%0A';
 
       for (const [key, value] of data.entries()) {
         if (value && value.trim() !== '') {
@@ -494,7 +494,7 @@ header { position: relative !important; }
         }
       }
 
-      const subject = encodeURIComponent('Centaur One Quote Request');
+      const subject = encodeURIComponent('CentaurOne Quote Request');
       window.location.href = 'mailto:brad@centaur.ag?subject=' + subject + '&body=' + body;
     });
   </script></body>
