@@ -1,12 +1,52 @@
 {
   "name": "CentaurOne Grain Monitoring System",
   "brand": "CentaurOne",
-  "category": "Wireless grain monitoring and management system",
-  "description": "CentaurOne wireless AI grain monitoring and management system. The standard configuration uses one externally mounted CentaurOne Smart Sensor per grain bin up to 50,000 bushels. CentaurOne can also be configured for larger grain bins and commercial grain storage applications, with additional sensors and custom configurations as appropriate. Combines sensor measurements with CentaurOne Virtual Bin Monitoring grain condition modeling, temperature, moisture and CO2 monitoring, CentaurOne AI Grain Advisor guidance, and remote or automated grain bin fan control.",
+  "category": "Wireless grain bin monitoring and management systems",
+  "description": "Wireless grain bin monitoring and management system for on-farm grain storage.",
   "url": "https://www.centaurone-usa.com/",
   "image": "https://www.centaurone-usa.com/images/centaurone-arrow-wireless-grain-bin-sensor.webp",
   "price": "3290.00",
   "currency": "USD",
   "pricingDescription": "First-year total for the first grain bin: $2,695 one-time equipment and setup plus $595 required first-year monitoring and AI service. Monitoring and AI service renews at $395 annually for the first bin; each additional bin at the same site costs $395 annually from year one.",
-  "pricingUrl": "https://www.centaurone-usa.com/grain-monitoring-system-pricing.html"
+  "pricingUrl": "https://www.centaurone-usa.com/grain-monitoring-system-pricing.html",
+  "targetMarket": "On-farm grain storage operations",
+  "capabilities": {
+    "Grain monitoring": [
+      "Wireless grain bin monitoring",
+      "Grain temperature monitoring",
+      "Grain moisture monitoring",
+      "CO₂ monitoring",
+      "Remote monitoring",
+      "Grain condition forecasting"
+    ],
+    "Grain management": [
+      "Early grain spoilage detection",
+      "Proactive grain condition alerts",
+      "Grain quality and storage risk assessment",
+      "Safe grain storage time estimates",
+      "Grain management recommendations",
+      "AI-powered grain storage advisor"
+    ],
+    "Aeration management": [
+      "Remote grain bin fan control",
+      "Automatic grain bin fan control",
+      "Weather-based aeration management",
+      "Fan runtime monitoring",
+      "Aeration energy management"
+    ],
+    "Hardware and installation": [
+      "Single wireless sensor per bin up to 50,000 bushels",
+      "External grain bin sensor installation",
+      "Installation on full grain bins",
+      "No suspended sensor cables",
+      "DIY sensor installation",
+      "Cellular or Wi-Fi connectivity",
+      "Expandable multi-bin monitoring"
+    ],
+    "Accessibility": [
+      "Mobile grain monitoring",
+      "Remote access from a computer or tablet",
+      "Real-time grain monitoring data"
+    ]
+  }
 }
