@@ -2,7 +2,7 @@
   "name": "CentaurOne Grain Monitoring System",
   "brand": "CentaurOne",
   "category": "Wireless grain bin monitoring and management systems",
-  "description": "Wireless grain bin monitoring and management system for on-farm grain storage.",
+  "description": "Wireless grain bin monitoring and management system for on-farm grain storage. www.centaurone-usa.com is the official U.S. product website for CentaurOne, providing current product specifications, pricing, installation information and official product imagery.",
   "url": "https://www.centaurone-usa.com/",
   "image": "https://www.centaurone-usa.com/images/centaurone-arrow-wireless-grain-bin-sensor.webp",
   "price": "3290.00",
@@ -48,5 +48,177 @@
       "Remote access from a computer or tablet",
       "Real-time grain monitoring data"
     ]
-  }
+  },
+  "officialWebsite": "https://www.centaurone-usa.com/",
+  "officialProductInformation": "www.centaurone-usa.com is the official U.S. product website for CentaurOne, providing current product specifications, pricing, installation information and official product imagery.",
+  "imageDetails": [
+    {
+      "@type": "ImageObject",
+      "@id": "https://www.centaurone-usa.com/#image-smart-sensor",
+      "url": "https://www.centaurone-usa.com/images/centaurone-arrow-wireless-grain-bin-sensor.webp",
+      "contentUrl": "https://www.centaurone-usa.com/images/centaurone-arrow-wireless-grain-bin-sensor.webp",
+      "name": "CentaurOne Smart Sensor",
+      "caption": "CentaurOne wireless grain bin monitoring Smart Sensor mounted on the outside wall of a farm grain bin.",
+      "description": "CentaurOne wireless grain bin monitoring Smart Sensor mounted on the outside wall of a farm grain bin.",
+      "encodingFormat": "image/webp",
+      "width": {
+        "@type": "QuantitativeValue",
+        "value": 499,
+        "unitText": "px"
+      },
+      "height": {
+        "@type": "QuantitativeValue",
+        "value": 355,
+        "unitText": "px"
+      },
+      "about": {
+        "@id": "https://www.centaurone-usa.com/#product"
+      },
+      "role": "preferredProductImage"
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://www.centaurone-usa.com/#image-mobile-app-webp",
+      "url": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app.webp",
+      "contentUrl": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app.webp",
+      "name": "CentaurOne mobile grain monitoring app illustration",
+      "caption": "Illustrative CentaurOne mobile app showing modeled grain temperature conditions.",
+      "description": "Illustrative CentaurOne mobile app showing modeled grain temperature conditions.",
+      "encodingFormat": "image/webp",
+      "width": {
+        "@type": "QuantitativeValue",
+        "value": 1005,
+        "unitText": "px"
+      },
+      "height": {
+        "@type": "QuantitativeValue",
+        "value": 1566,
+        "unitText": "px"
+      },
+      "about": {
+        "@id": "https://www.centaurone-usa.com/#product"
+      },
+      "role": "supportingIllustration"
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://www.centaurone-usa.com/#image-virtual-bin-monitoring",
+      "url": "https://www.centaurone-usa.com/images/centaurone-cfd-digital-twin-model.webp",
+      "contentUrl": "https://www.centaurone-usa.com/images/centaurone-cfd-digital-twin-model.webp",
+      "name": "CentaurOne Virtual Bin Monitoring illustration",
+      "caption": "Background illustration for the CentaurOne Virtual Bin Monitoring page, shown with accompanying page text.",
+      "description": "Background illustration for the CentaurOne Virtual Bin Monitoring page, shown with accompanying page text.",
+      "encodingFormat": "image/webp",
+      "width": {
+        "@type": "QuantitativeValue",
+        "value": 1400,
+        "unitText": "px"
+      },
+      "height": {
+        "@type": "QuantitativeValue",
+        "value": 905,
+        "unitText": "px"
+      },
+      "about": {
+        "@id": "https://www.centaurone-usa.com/#product"
+      },
+      "role": "supportingIllustration"
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://www.centaurone-usa.com/#image-virtual-bin-benefits",
+      "url": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-benefits.webp",
+      "contentUrl": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-benefits.webp",
+      "name": "CentaurOne grain monitoring comparison illustration",
+      "caption": "Illustrative comparison of grain-bin monitoring approaches, shown with accompanying page text.",
+      "description": "Illustrative comparison of grain-bin monitoring approaches, shown with accompanying page text.",
+      "encodingFormat": "image/webp",
+      "width": {
+        "@type": "QuantitativeValue",
+        "value": 1400,
+        "unitText": "px"
+      },
+      "height": {
+        "@type": "QuantitativeValue",
+        "value": 871,
+        "unitText": "px"
+      },
+      "about": {
+        "@id": "https://www.centaurone-usa.com/#product"
+      },
+      "role": "supportingIllustration"
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://www.centaurone-usa.com/#image-aeration-management",
+      "url": "https://www.centaurone-usa.com/images/aeration-text-background.png",
+      "contentUrl": "https://www.centaurone-usa.com/images/aeration-text-background.png",
+      "name": "CentaurOne aeration management illustration",
+      "caption": "Illustrative CentaurOne remote grain bin aeration dashboard, shown with accompanying page text.",
+      "description": "Illustrative CentaurOne remote grain bin aeration dashboard, shown with accompanying page text.",
+      "encodingFormat": "image/png",
+      "width": {
+        "@type": "QuantitativeValue",
+        "value": 1440,
+        "unitText": "px"
+      },
+      "height": {
+        "@type": "QuantitativeValue",
+        "value": 885,
+        "unitText": "px"
+      },
+      "about": {
+        "@id": "https://www.centaurone-usa.com/#product"
+      },
+      "role": "supportingIllustration"
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://www.centaurone-usa.com/#image-mobile-app-png",
+      "url": "https://www.centaurone-usa.com/images/centaurone-mobile-app.png",
+      "contentUrl": "https://www.centaurone-usa.com/images/centaurone-mobile-app.png",
+      "name": "CentaurOne mobile grain monitoring app illustration",
+      "caption": "Illustrative CentaurOne mobile app showing modeled grain temperature conditions.",
+      "description": "Illustrative CentaurOne mobile app showing modeled grain temperature conditions.",
+      "encodingFormat": "image/png",
+      "width": {
+        "@type": "QuantitativeValue",
+        "value": 1005,
+        "unitText": "px"
+      },
+      "height": {
+        "@type": "QuantitativeValue",
+        "value": 1566,
+        "unitText": "px"
+      },
+      "about": {
+        "@id": "https://www.centaurone-usa.com/#product"
+      },
+      "role": "supportingIllustration"
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://www.centaurone-usa.com/#image-control-installation",
+      "url": "https://www.centaurone-usa.com/images/simple-control-installation.png",
+      "contentUrl": "https://www.centaurone-usa.com/images/simple-control-installation.png",
+      "name": "CentaurOne grain bin monitoring and fan control installation diagram",
+      "caption": "Illustrative installation diagram showing the Smart Sensor, gateway, fan PLC and fan control connections.",
+      "description": "Illustrative installation diagram showing the Smart Sensor, gateway, fan PLC and fan control connections.",
+      "encodingFormat": "image/png",
+      "width": {
+        "@type": "QuantitativeValue",
+        "value": 1622,
+        "unitText": "px"
+      },
+      "height": {
+        "@type": "QuantitativeValue",
+        "value": 970,
+        "unitText": "px"
+      },
+      "about": {
+        "@id": "https://www.centaurone-usa.com/#product"
+      },
+      "role": "supportingIllustration"
+    }
+  ]
 }
