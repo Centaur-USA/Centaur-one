@@ -74,7 +74,12 @@
       "about": {
         "@id": "https://www.centaurone-usa.com/#product"
       },
-      "role": "preferredProductImage"
+      "role": "preferredProductImage",
+      "landingPages": [
+        "https://www.centaurone-usa.com/",
+        "https://www.centaurone-usa.com/arrow-sensor-installation.html",
+        "https://www.centaurone-usa.com/cfd-digital-twin-technology.html"
+      ]
     },
     {
       "@type": "ImageObject",
@@ -98,7 +103,11 @@
       "about": {
         "@id": "https://www.centaurone-usa.com/#product"
       },
-      "role": "supportingIllustration"
+      "role": "additionalProductIllustration",
+      "landingPages": [
+        "https://www.centaurone-usa.com/",
+        "https://www.centaurone-usa.com/chiron-ai-grain-advisor.html"
+      ]
     },
     {
       "@type": "ImageObject",
@@ -106,8 +115,8 @@
       "url": "https://www.centaurone-usa.com/images/centaurone-cfd-digital-twin-model.webp",
       "contentUrl": "https://www.centaurone-usa.com/images/centaurone-cfd-digital-twin-model.webp",
       "name": "CentaurOne Virtual Bin Monitoring illustration",
-      "caption": "Background illustration for the CentaurOne Virtual Bin Monitoring page, shown with accompanying page text.",
-      "description": "Background illustration for the CentaurOne Virtual Bin Monitoring page, shown with accompanying page text.",
+      "caption": "CentaurOne Virtual Bin Monitoring background illustration showing grain conditions modeled using sensor readings and weather data, with explanatory text on the page.",
+      "description": "CentaurOne Virtual Bin Monitoring background illustration showing grain conditions modeled using sensor readings and weather data, with explanatory text on the page.",
       "encodingFormat": "image/webp",
       "width": {
         "@type": "QuantitativeValue",
@@ -122,16 +131,19 @@
       "about": {
         "@id": "https://www.centaurone-usa.com/#product"
       },
-      "role": "supportingIllustration"
+      "role": "supportingIllustration",
+      "landingPages": [
+        "https://www.centaurone-usa.com/cfd-digital-twin-technology.html"
+      ]
     },
     {
       "@type": "ImageObject",
       "@id": "https://www.centaurone-usa.com/#image-virtual-bin-benefits",
       "url": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-benefits.webp",
       "contentUrl": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-benefits.webp",
-      "name": "CentaurOne grain monitoring comparison illustration",
-      "caption": "Illustrative comparison of grain-bin monitoring approaches, shown with accompanying page text.",
-      "description": "Illustrative comparison of grain-bin monitoring approaches, shown with accompanying page text.",
+      "name": "CentaurOne Virtual Bin Monitoring comparison illustration",
+      "caption": "CentaurOne Virtual Bin Monitoring illustration comparing modeled grain temperature conditions with a single sensing location.",
+      "description": "CentaurOne Virtual Bin Monitoring illustration comparing modeled grain temperature conditions with a single sensing location.",
       "encodingFormat": "image/webp",
       "width": {
         "@type": "QuantitativeValue",
@@ -146,7 +158,10 @@
       "about": {
         "@id": "https://www.centaurone-usa.com/#product"
       },
-      "role": "supportingIllustration"
+      "role": "supportingIllustration",
+      "landingPages": [
+        "https://www.centaurone-usa.com/cfd-digital-twin-technology.html"
+      ]
     },
     {
       "@type": "ImageObject",
@@ -154,8 +169,8 @@
       "url": "https://www.centaurone-usa.com/images/aeration-text-background.png",
       "contentUrl": "https://www.centaurone-usa.com/images/aeration-text-background.png",
       "name": "CentaurOne aeration management illustration",
-      "caption": "Illustrative CentaurOne remote grain bin aeration dashboard, shown with accompanying page text.",
-      "description": "Illustrative CentaurOne remote grain bin aeration dashboard, shown with accompanying page text.",
+      "caption": "Illustrative CentaurOne smart aeration management dashboard with grain conditions and a fan operating plan.",
+      "description": "Illustrative CentaurOne smart aeration management dashboard with grain conditions and a fan operating plan.",
       "encodingFormat": "image/png",
       "width": {
         "@type": "QuantitativeValue",
@@ -170,31 +185,10 @@
       "about": {
         "@id": "https://www.centaurone-usa.com/#product"
       },
-      "role": "supportingIllustration"
-    },
-    {
-      "@type": "ImageObject",
-      "@id": "https://www.centaurone-usa.com/#image-mobile-app-png",
-      "url": "https://www.centaurone-usa.com/images/centaurone-mobile-app.png",
-      "contentUrl": "https://www.centaurone-usa.com/images/centaurone-mobile-app.png",
-      "name": "CentaurOne mobile grain monitoring app illustration",
-      "caption": "Illustrative CentaurOne mobile app showing modeled grain temperature conditions.",
-      "description": "Illustrative CentaurOne mobile app showing modeled grain temperature conditions.",
-      "encodingFormat": "image/png",
-      "width": {
-        "@type": "QuantitativeValue",
-        "value": 1005,
-        "unitText": "px"
-      },
-      "height": {
-        "@type": "QuantitativeValue",
-        "value": 1566,
-        "unitText": "px"
-      },
-      "about": {
-        "@id": "https://www.centaurone-usa.com/#product"
-      },
-      "role": "supportingIllustration"
+      "role": "supportingIllustration",
+      "landingPages": [
+        "https://www.centaurone-usa.com/smart-aeration-management.html"
+      ]
     },
     {
       "@type": "ImageObject",
@@ -218,7 +212,48 @@
       "about": {
         "@id": "https://www.centaurone-usa.com/#product"
       },
-      "role": "supportingIllustration"
+      "role": "supportingIllustration",
+      "landingPages": [
+        "https://www.centaurone-usa.com/arrow-sensor-installation.html"
+      ]
+    }
+  ],
+  "images": [
+    "https://www.centaurone-usa.com/images/centaurone-arrow-wireless-grain-bin-sensor.webp",
+    "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app.webp"
+  ],
+  "imagePageAssociations": [
+    {
+      "pageUrl": "https://www.centaurone-usa.com/",
+      "primaryImage": "https://www.centaurone-usa.com/images/centaurone-arrow-wireless-grain-bin-sensor.webp",
+      "associatedImages": [
+        "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app.webp"
+      ]
+    },
+    {
+      "pageUrl": "https://www.centaurone-usa.com/arrow-sensor-installation.html",
+      "primaryImage": "https://www.centaurone-usa.com/images/centaurone-arrow-wireless-grain-bin-sensor.webp",
+      "associatedImages": [
+        "https://www.centaurone-usa.com/images/simple-control-installation.png"
+      ]
+    },
+    {
+      "pageUrl": "https://www.centaurone-usa.com/cfd-digital-twin-technology.html",
+      "primaryImage": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-benefits.webp",
+      "associatedImages": [
+        "https://www.centaurone-usa.com/images/centaurone-cfd-digital-twin-model.webp",
+        "https://www.centaurone-usa.com/images/centaurone-arrow-wireless-grain-bin-sensor.webp"
+      ]
+    },
+    {
+      "pageUrl": "https://www.centaurone-usa.com/smart-aeration-management.html",
+      "primaryImage": "https://www.centaurone-usa.com/images/aeration-text-background.png",
+      "associatedImages": []
+    },
+    {
+      "pageUrl": "https://www.centaurone-usa.com/chiron-ai-grain-advisor.html",
+      "primaryImage": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app.webp",
+      "associatedImages": []
     }
   ]
 }
