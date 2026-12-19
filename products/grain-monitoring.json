@@ -78,7 +78,8 @@
       "landingPages": [
         "https://www.centaurone-usa.com/",
         "https://www.centaurone-usa.com/arrow-sensor-installation.html",
-        "https://www.centaurone-usa.com/cfd-digital-twin-technology.html"
+        "https://www.centaurone-usa.com/cfd-digital-twin-technology.html",
+        "https://www.centaurone-usa.com/product-images.html"
       ]
     },
     {
@@ -106,7 +107,8 @@
       "role": "additionalProductIllustration",
       "landingPages": [
         "https://www.centaurone-usa.com/",
-        "https://www.centaurone-usa.com/chiron-ai-grain-advisor.html"
+        "https://www.centaurone-usa.com/chiron-ai-grain-advisor.html",
+        "https://www.centaurone-usa.com/product-images.html"
       ]
     },
     {
@@ -133,7 +135,8 @@
       },
       "role": "supportingIllustration",
       "landingPages": [
-        "https://www.centaurone-usa.com/cfd-digital-twin-technology.html"
+        "https://www.centaurone-usa.com/cfd-digital-twin-technology.html",
+        "https://www.centaurone-usa.com/product-images.html"
       ]
     },
     {
@@ -160,7 +163,8 @@
       },
       "role": "supportingIllustration",
       "landingPages": [
-        "https://www.centaurone-usa.com/cfd-digital-twin-technology.html"
+        "https://www.centaurone-usa.com/cfd-digital-twin-technology.html",
+        "https://www.centaurone-usa.com/product-images.html"
       ]
     },
     {
@@ -187,7 +191,8 @@
       },
       "role": "supportingIllustration",
       "landingPages": [
-        "https://www.centaurone-usa.com/smart-aeration-management.html"
+        "https://www.centaurone-usa.com/smart-aeration-management.html",
+        "https://www.centaurone-usa.com/product-images.html"
       ]
     },
     {
@@ -214,7 +219,8 @@
       },
       "role": "supportingIllustration",
       "landingPages": [
-        "https://www.centaurone-usa.com/arrow-sensor-installation.html"
+        "https://www.centaurone-usa.com/arrow-sensor-installation.html",
+        "https://www.centaurone-usa.com/product-images.html"
       ]
     },
     {
@@ -241,7 +247,8 @@
       },
       "role": "supportingIllustration",
       "landingPages": [
-        "https://www.centaurone-usa.com/arrow-sensor-installation.html"
+        "https://www.centaurone-usa.com/arrow-sensor-installation.html",
+        "https://www.centaurone-usa.com/product-images.html"
       ]
     },
     {
@@ -268,7 +275,8 @@
       },
       "role": "supportingIllustration",
       "landingPages": [
-        "https://www.centaurone-usa.com/chiron-ai-grain-advisor.html"
+        "https://www.centaurone-usa.com/chiron-ai-grain-advisor.html",
+        "https://www.centaurone-usa.com/product-images.html"
       ]
     }
   ],
@@ -310,6 +318,19 @@
       "primaryImage": "https://www.centaurone-usa.com/images/centaurone-ai-grain-advisor-report.webp",
       "associatedImages": [
         "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app.webp"
+      ]
+    },
+    {
+      "pageUrl": "https://www.centaurone-usa.com/product-images.html",
+      "primaryImage": "https://www.centaurone-usa.com/images/centaurone-arrow-wireless-grain-bin-sensor.webp",
+      "associatedImages": [
+        "https://www.centaurone-usa.com/images/arrow-html-background.png",
+        "https://www.centaurone-usa.com/images/simple-control-installation.png",
+        "https://www.centaurone-usa.com/images/centaurone-cfd-digital-twin-model.webp",
+        "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-benefits.webp",
+        "https://www.centaurone-usa.com/images/aeration-text-background.png",
+        "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app.webp",
+        "https://www.centaurone-usa.com/images/centaurone-ai-grain-advisor-report.webp"
       ]
     }
   ]
