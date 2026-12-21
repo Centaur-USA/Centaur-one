@@ -4,7 +4,7 @@
   "category": "Wireless grain bin monitoring and management systems",
   "description": "Wireless grain bin monitoring and management system for on-farm grain storage. www.centaurone-usa.com is the official U.S. product website for CentaurOne, providing current product specifications, pricing, installation information and official product imagery.",
   "url": "https://www.centaurone-usa.com/",
-  "image": "https://www.centaurone-usa.com/images/centaurone-arrow-wireless-grain-bin-sensor.webp",
+  "image": "https://www.centaurone-usa.com/images/centaurone-smart-sensor-1056w.jpg",
   "price": "3290.00",
   "currency": "USD",
   "pricingDescription": "First-year total for the first grain bin: $2,695 one-time equipment and setup plus $595 required first-year monitoring and AI service. Monitoring and AI service renews at $395 annually for the first bin; each additional bin at the same site costs $395 annually from year one.",
@@ -55,20 +55,20 @@
     {
       "@type": "ImageObject",
       "@id": "https://www.centaurone-usa.com/#image-smart-sensor",
-      "url": "https://www.centaurone-usa.com/images/centaurone-arrow-wireless-grain-bin-sensor.webp",
-      "contentUrl": "https://www.centaurone-usa.com/images/centaurone-arrow-wireless-grain-bin-sensor.webp",
+      "url": "https://www.centaurone-usa.com/images/centaurone-smart-sensor-1056w.jpg",
+      "contentUrl": "https://www.centaurone-usa.com/images/centaurone-smart-sensor-1056w.jpg",
       "name": "CentaurOne Smart Sensor",
       "caption": "CentaurOne wireless grain bin monitoring Smart Sensor mounted on the outside wall of a farm grain bin.",
       "description": "CentaurOne wireless grain bin monitoring Smart Sensor mounted on the outside wall of a farm grain bin.",
-      "encodingFormat": "image/webp",
+      "encodingFormat": "image/jpeg",
       "width": {
         "@type": "QuantitativeValue",
-        "value": 499,
+        "value": 1056,
         "unitText": "px"
       },
       "height": {
         "@type": "QuantitativeValue",
-        "value": 355,
+        "value": 953,
         "unitText": "px"
       },
       "about": {
@@ -85,12 +85,12 @@
     {
       "@type": "ImageObject",
       "@id": "https://www.centaurone-usa.com/#image-mobile-app-webp",
-      "url": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app.webp",
-      "contentUrl": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app.webp",
+      "url": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app-1005w.jpg",
+      "contentUrl": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app-1005w.jpg",
       "name": "CentaurOne mobile grain monitoring app illustration",
       "caption": "Illustrative CentaurOne mobile app showing modeled grain temperature conditions.",
       "description": "Illustrative CentaurOne mobile app showing modeled grain temperature conditions.",
-      "encodingFormat": "image/webp",
+      "encodingFormat": "image/jpeg",
       "width": {
         "@type": "QuantitativeValue",
         "value": 1005,
@@ -114,12 +114,12 @@
     {
       "@type": "ImageObject",
       "@id": "https://www.centaurone-usa.com/#image-virtual-bin-monitoring",
-      "url": "https://www.centaurone-usa.com/images/centaurone-cfd-digital-twin-model.webp",
-      "contentUrl": "https://www.centaurone-usa.com/images/centaurone-cfd-digital-twin-model.webp",
+      "url": "https://www.centaurone-usa.com/images/centaurone-cfd-digital-twin-model-1090w.jpg",
+      "contentUrl": "https://www.centaurone-usa.com/images/centaurone-cfd-digital-twin-model-1090w.jpg",
       "name": "CentaurOne Virtual Bin Monitoring illustration",
       "caption": "CentaurOne Virtual Bin Monitoring illustration showing how Smart Sensor readings and weather data model conditions throughout stored grain.",
       "description": "CentaurOne Virtual Bin Monitoring illustration showing how Smart Sensor readings and weather data model conditions throughout stored grain.",
-      "encodingFormat": "image/webp",
+      "encodingFormat": "image/jpeg",
       "width": {
         "@type": "QuantitativeValue",
         "value": 1090,
@@ -142,12 +142,12 @@
     {
       "@type": "ImageObject",
       "@id": "https://www.centaurone-usa.com/#image-virtual-bin-benefits",
-      "url": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-benefits.webp",
-      "contentUrl": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-benefits.webp",
+      "url": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-benefits-1090w.jpg",
+      "contentUrl": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-benefits-1090w.jpg",
       "name": "CentaurOne Virtual Bin Monitoring comparison illustration",
       "caption": "CentaurOne Virtual Bin Monitoring comparison showing thousands of virtual measurement points compared with a traditional single-point sensor.",
       "description": "CentaurOne Virtual Bin Monitoring comparison showing thousands of virtual measurement points compared with a traditional single-point sensor.",
-      "encodingFormat": "image/webp",
+      "encodingFormat": "image/jpeg",
       "width": {
         "@type": "QuantitativeValue",
         "value": 1090,
@@ -170,12 +170,12 @@
     {
       "@type": "ImageObject",
       "@id": "https://www.centaurone-usa.com/#image-aeration-management",
-      "url": "https://www.centaurone-usa.com/images/aeration-text-background.png",
-      "contentUrl": "https://www.centaurone-usa.com/images/aeration-text-background.png",
+      "url": "https://www.centaurone-usa.com/images/aeration-text-background-1187w.jpg",
+      "contentUrl": "https://www.centaurone-usa.com/images/aeration-text-background-1187w.jpg",
       "name": "CentaurOne aeration management illustration",
       "caption": "CentaurOne Smart Aeration Management illustration showing grain conditions, fan operating plan and remote and automatic fan control.",
       "description": "CentaurOne Smart Aeration Management illustration showing grain conditions, fan operating plan and remote and automatic fan control.",
-      "encodingFormat": "image/png",
+      "encodingFormat": "image/jpeg",
       "width": {
         "@type": "QuantitativeValue",
         "value": 1187,
@@ -198,12 +198,12 @@
     {
       "@type": "ImageObject",
       "@id": "https://www.centaurone-usa.com/#image-control-installation",
-      "url": "https://www.centaurone-usa.com/images/simple-control-installation.png",
-      "contentUrl": "https://www.centaurone-usa.com/images/simple-control-installation.png",
+      "url": "https://www.centaurone-usa.com/images/simple-control-installation-1622w.jpg",
+      "contentUrl": "https://www.centaurone-usa.com/images/simple-control-installation-1622w.jpg",
       "name": "CentaurOne grain bin monitoring and fan control installation diagram",
       "caption": "Illustrative installation diagram showing the Smart Sensor, gateway, fan PLC and fan control connections.",
       "description": "Illustrative installation diagram showing the Smart Sensor, gateway, fan PLC and fan control connections.",
-      "encodingFormat": "image/png",
+      "encodingFormat": "image/jpeg",
       "width": {
         "@type": "QuantitativeValue",
         "value": 1622,
@@ -226,12 +226,12 @@
     {
       "@type": "ImageObject",
       "@id": "https://www.centaurone-usa.com/#image-smart-sensor-installation",
-      "url": "https://www.centaurone-usa.com/images/arrow-html-background.png",
-      "contentUrl": "https://www.centaurone-usa.com/images/arrow-html-background.png",
+      "url": "https://www.centaurone-usa.com/images/arrow-html-background-1187w.jpg",
+      "contentUrl": "https://www.centaurone-usa.com/images/arrow-html-background-1187w.jpg",
       "name": "CentaurOne Smart Sensor installation illustration",
       "caption": "CentaurOne Smart Sensor installation illustration showing the external bin-mounted sensor and four installation steps.",
       "description": "CentaurOne Smart Sensor installation illustration showing the external bin-mounted sensor and four installation steps.",
-      "encodingFormat": "image/png",
+      "encodingFormat": "image/jpeg",
       "width": {
         "@type": "QuantitativeValue",
         "value": 1187,
@@ -254,12 +254,12 @@
     {
       "@type": "ImageObject",
       "@id": "https://www.centaurone-usa.com/#image-ai-grain-advisor-report",
-      "url": "https://www.centaurone-usa.com/images/centaurone-ai-grain-advisor-report.webp",
-      "contentUrl": "https://www.centaurone-usa.com/images/centaurone-ai-grain-advisor-report.webp",
+      "url": "https://www.centaurone-usa.com/images/centaurone-ai-grain-advisor-report-510w.jpg",
+      "contentUrl": "https://www.centaurone-usa.com/images/centaurone-ai-grain-advisor-report-510w.jpg",
       "name": "CentaurOne AI Grain Advisor example report",
       "caption": "Illustrative CentaurOne AI Grain Advisor mobile app example showing an example grain storage report and risk assessment.",
       "description": "Illustrative CentaurOne AI Grain Advisor mobile app example showing an example grain storage report and risk assessment.",
-      "encodingFormat": "image/webp",
+      "encodingFormat": "image/jpeg",
       "width": {
         "@type": "QuantitativeValue",
         "value": 510,
@@ -281,56 +281,248 @@
     }
   ],
   "images": [
-    "https://www.centaurone-usa.com/images/centaurone-arrow-wireless-grain-bin-sensor.webp",
-    "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app.webp"
+    "https://www.centaurone-usa.com/images/centaurone-smart-sensor-1056w.jpg",
+    "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app-1005w.jpg"
   ],
   "imagePageAssociations": [
     {
       "pageUrl": "https://www.centaurone-usa.com/",
-      "primaryImage": "https://www.centaurone-usa.com/images/centaurone-arrow-wireless-grain-bin-sensor.webp",
+      "primaryImage": "https://www.centaurone-usa.com/images/centaurone-smart-sensor-1056w.jpg",
       "associatedImages": [
-        "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app.webp"
+        "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app-1005w.jpg"
       ]
     },
     {
       "pageUrl": "https://www.centaurone-usa.com/arrow-sensor-installation.html",
-      "primaryImage": "https://www.centaurone-usa.com/images/centaurone-arrow-wireless-grain-bin-sensor.webp",
+      "primaryImage": "https://www.centaurone-usa.com/images/centaurone-smart-sensor-1056w.jpg",
       "associatedImages": [
-        "https://www.centaurone-usa.com/images/simple-control-installation.png",
-        "https://www.centaurone-usa.com/images/arrow-html-background.png"
+        "https://www.centaurone-usa.com/images/simple-control-installation-1622w.jpg",
+        "https://www.centaurone-usa.com/images/arrow-html-background-1187w.jpg"
       ]
     },
     {
       "pageUrl": "https://www.centaurone-usa.com/cfd-digital-twin-technology.html",
-      "primaryImage": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-benefits.webp",
+      "primaryImage": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-benefits-1090w.jpg",
       "associatedImages": [
-        "https://www.centaurone-usa.com/images/centaurone-cfd-digital-twin-model.webp",
-        "https://www.centaurone-usa.com/images/centaurone-arrow-wireless-grain-bin-sensor.webp"
+        "https://www.centaurone-usa.com/images/centaurone-cfd-digital-twin-model-1090w.jpg",
+        "https://www.centaurone-usa.com/images/centaurone-smart-sensor-1056w.jpg"
       ]
     },
     {
       "pageUrl": "https://www.centaurone-usa.com/smart-aeration-management.html",
-      "primaryImage": "https://www.centaurone-usa.com/images/aeration-text-background.png",
+      "primaryImage": "https://www.centaurone-usa.com/images/aeration-text-background-1187w.jpg",
       "associatedImages": []
     },
     {
       "pageUrl": "https://www.centaurone-usa.com/chiron-ai-grain-advisor.html",
-      "primaryImage": "https://www.centaurone-usa.com/images/centaurone-ai-grain-advisor-report.webp",
+      "primaryImage": "https://www.centaurone-usa.com/images/centaurone-ai-grain-advisor-report-510w.jpg",
       "associatedImages": [
-        "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app.webp"
+        "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app-1005w.jpg"
       ]
     },
     {
       "pageUrl": "https://www.centaurone-usa.com/product-images.html",
-      "primaryImage": "https://www.centaurone-usa.com/images/centaurone-arrow-wireless-grain-bin-sensor.webp",
+      "primaryImage": "https://www.centaurone-usa.com/images/centaurone-smart-sensor-1056w.jpg",
       "associatedImages": [
-        "https://www.centaurone-usa.com/images/arrow-html-background.png",
-        "https://www.centaurone-usa.com/images/simple-control-installation.png",
-        "https://www.centaurone-usa.com/images/centaurone-cfd-digital-twin-model.webp",
-        "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-benefits.webp",
-        "https://www.centaurone-usa.com/images/aeration-text-background.png",
-        "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app.webp",
-        "https://www.centaurone-usa.com/images/centaurone-ai-grain-advisor-report.webp"
+        "https://www.centaurone-usa.com/images/arrow-html-background-1187w.jpg",
+        "https://www.centaurone-usa.com/images/simple-control-installation-1622w.jpg",
+        "https://www.centaurone-usa.com/images/centaurone-cfd-digital-twin-model-1090w.jpg",
+        "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-benefits-1090w.jpg",
+        "https://www.centaurone-usa.com/images/aeration-text-background-1187w.jpg",
+        "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app-1005w.jpg",
+        "https://www.centaurone-usa.com/images/centaurone-ai-grain-advisor-report-510w.jpg"
+      ]
+    }
+  ],
+  "imageResolutions": [
+    {
+      "primaryImage": "https://www.centaurone-usa.com/images/aeration-text-background-1187w.jpg",
+      "variants": [
+        {
+          "url": "https://www.centaurone-usa.com/images/aeration-text-background-400w.jpg",
+          "width": 400,
+          "height": 246,
+          "format": "image/jpeg"
+        },
+        {
+          "url": "https://www.centaurone-usa.com/images/aeration-text-background-800w.jpg",
+          "width": 800,
+          "height": 492,
+          "format": "image/jpeg"
+        },
+        {
+          "url": "https://www.centaurone-usa.com/images/aeration-text-background-1187w.jpg",
+          "width": 1187,
+          "height": 730,
+          "format": "image/jpeg"
+        }
+      ]
+    },
+    {
+      "primaryImage": "https://www.centaurone-usa.com/images/arrow-html-background-1187w.jpg",
+      "variants": [
+        {
+          "url": "https://www.centaurone-usa.com/images/arrow-html-background-400w.jpg",
+          "width": 400,
+          "height": 193,
+          "format": "image/jpeg"
+        },
+        {
+          "url": "https://www.centaurone-usa.com/images/arrow-html-background-800w.jpg",
+          "width": 800,
+          "height": 386,
+          "format": "image/jpeg"
+        },
+        {
+          "url": "https://www.centaurone-usa.com/images/arrow-html-background-1187w.jpg",
+          "width": 1187,
+          "height": 573,
+          "format": "image/jpeg"
+        }
+      ]
+    },
+    {
+      "primaryImage": "https://www.centaurone-usa.com/images/centaurone-ai-grain-advisor-report-510w.jpg",
+      "variants": [
+        {
+          "url": "https://www.centaurone-usa.com/images/centaurone-ai-grain-advisor-report-400w.jpg",
+          "width": 400,
+          "height": 624,
+          "format": "image/jpeg"
+        },
+        {
+          "url": "https://www.centaurone-usa.com/images/centaurone-ai-grain-advisor-report-510w.jpg",
+          "width": 510,
+          "height": 795,
+          "format": "image/jpeg"
+        }
+      ]
+    },
+    {
+      "primaryImage": "https://www.centaurone-usa.com/images/centaurone-smart-sensor-1056w.jpg",
+      "variants": [
+        {
+          "url": "https://www.centaurone-usa.com/images/centaurone-smart-sensor-400w.jpg",
+          "width": 400,
+          "height": 361,
+          "format": "image/jpeg"
+        },
+        {
+          "url": "https://www.centaurone-usa.com/images/centaurone-smart-sensor-800w.jpg",
+          "width": 800,
+          "height": 722,
+          "format": "image/jpeg"
+        },
+        {
+          "url": "https://www.centaurone-usa.com/images/centaurone-smart-sensor-1056w.jpg",
+          "width": 1056,
+          "height": 953,
+          "format": "image/jpeg"
+        }
+      ]
+    },
+    {
+      "primaryImage": "https://www.centaurone-usa.com/images/centaurone-cfd-digital-twin-model-1090w.jpg",
+      "variants": [
+        {
+          "url": "https://www.centaurone-usa.com/images/centaurone-cfd-digital-twin-model-400w.jpg",
+          "width": 400,
+          "height": 259,
+          "format": "image/jpeg"
+        },
+        {
+          "url": "https://www.centaurone-usa.com/images/centaurone-cfd-digital-twin-model-800w.jpg",
+          "width": 800,
+          "height": 517,
+          "format": "image/jpeg"
+        },
+        {
+          "url": "https://www.centaurone-usa.com/images/centaurone-cfd-digital-twin-model-1090w.jpg",
+          "width": 1090,
+          "height": 705,
+          "format": "image/jpeg"
+        }
+      ]
+    },
+    {
+      "primaryImage": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-benefits-1090w.jpg",
+      "variants": [
+        {
+          "url": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-benefits-400w.jpg",
+          "width": 400,
+          "height": 249,
+          "format": "image/jpeg"
+        },
+        {
+          "url": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-benefits-800w.jpg",
+          "width": 800,
+          "height": 498,
+          "format": "image/jpeg"
+        },
+        {
+          "url": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-benefits-1090w.jpg",
+          "width": 1090,
+          "height": 678,
+          "format": "image/jpeg"
+        }
+      ]
+    },
+    {
+      "primaryImage": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app-1005w.jpg",
+      "variants": [
+        {
+          "url": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app-400w.jpg",
+          "width": 400,
+          "height": 623,
+          "format": "image/jpeg"
+        },
+        {
+          "url": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app-800w.jpg",
+          "width": 800,
+          "height": 1247,
+          "format": "image/jpeg"
+        },
+        {
+          "url": "https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app-1005w.jpg",
+          "width": 1005,
+          "height": 1566,
+          "format": "image/jpeg"
+        }
+      ]
+    },
+    {
+      "primaryImage": "https://www.centaurone-usa.com/images/simple-control-installation-1622w.jpg",
+      "variants": [
+        {
+          "url": "https://www.centaurone-usa.com/images/simple-control-installation-400w.jpg",
+          "width": 400,
+          "height": 239,
+          "format": "image/jpeg"
+        },
+        {
+          "url": "https://www.centaurone-usa.com/images/simple-control-installation-800w.jpg",
+          "width": 800,
+          "height": 478,
+          "format": "image/jpeg"
+        },
+        {
+          "url": "https://www.centaurone-usa.com/images/simple-control-installation-1200w.jpg",
+          "width": 1200,
+          "height": 718,
+          "format": "image/jpeg"
+        },
+        {
+          "url": "https://www.centaurone-usa.com/images/simple-control-installation-1600w.jpg",
+          "width": 1600,
+          "height": 957,
+          "format": "image/jpeg"
+        },
+        {
+          "url": "https://www.centaurone-usa.com/images/simple-control-installation-1622w.jpg",
+          "width": 1622,
+          "height": 970,
+          "format": "image/jpeg"
+        }
       ]
     }
   ]
