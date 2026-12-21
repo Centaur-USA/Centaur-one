@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.centaurone-usa.com/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://www.centaurone-usa.com/images/centaurone-smart-sensor-1056w.jpg</image:loc>
     </image:image>
@@ -15,6 +15,15 @@
     <image:image>
       <image:loc>https://www.centaurone-usa.com/images/centaurone-grain-monitoring-mobile-app.webp</image:loc>
     </image:image>
+      <video:video>
+      <video:thumbnail_loc>https://www.centaurone-usa.com/images/centaurone-grain-monitoring-video-thumbnail.jpg</video:thumbnail_loc>
+      <video:title>CentaurOne Grain Monitoring System Overview</video:title>
+      <video:description>See how one wireless Smart Sensor installed outside the grain bin works with Virtual Bin Monitoring, AI Grain Advisor and Smart Aeration Management to help farmers predict grain problems and protect grain quality.</video:description>
+      <video:content_loc>https://www.centaurone-usa.com/centaurone-grain-monitoring-overview.mp4</video:content_loc>
+      <video:duration>97</video:duration>
+      <video:publication_date>2026-12-21</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
   <url>
     <loc>https://www.centaurone-usa.com/cfd-digital-twin-technology.html</loc>
@@ -104,7 +113,7 @@
   </url>
   <url>
     <loc>https://www.centaurone-usa.com/product-images.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://www.centaurone-usa.com/images/centaurone-smart-sensor-1056w.jpg</image:loc>
     </image:image>
@@ -152,6 +161,9 @@
     </image:image>
     <image:image>
       <image:loc>https://www.centaurone-usa.com/images/centaurone-ai-grain-advisor-report.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.centaurone-usa.com/images/centaurone-smart-sensor-original-view-499w.jpg</image:loc>
     </image:image>
   </url>
 </urlset>
