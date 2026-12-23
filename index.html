@@ -4,6 +4,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
+<script>
+  // Keep the default document at the single canonical public homepage URL.
+  if (window.location.pathname === '/index.html') {
+    window.location.replace('https://www.centaurone-usa.com/' + window.location.search + window.location.hash);
+  }
+</script>
 <title>Wireless Grain Bin Monitoring System | CentaurOne</title>
 <meta name="description" content="CentaurOne wireless grain bin monitoring for farmers. Measure temperature, moisture and CO₂, predict grain problems, and control fans remotely."/>
 <meta property="og:site_name" content="CentaurOne"/>
